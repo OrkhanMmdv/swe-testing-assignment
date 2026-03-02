@@ -18,4 +18,4 @@ class QuickCalc:
 
     def clear(self):
         self.current = 0
-        return self.current
+        return 0
