@@ -13,7 +13,7 @@ class QuickCalc:
 
     def divide(self, a, b):
         if b == 0:
-            raise ValueError("Cannot divide by zero")
+            raise ValueError("Division by zero is not allowed")
         return a / b
 
     def clear(self):
